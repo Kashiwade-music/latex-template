@@ -1,6 +1,6 @@
 # LaTeX
 
-Windows 用の LaTeX テンプレートです。日本語の[レポート](templates/article-ja/main.tex)・[章立ての報告書](templates/report-ja/main.tex)・[英語の記事](templates/article-en/main.tex)を選べます。
+LaTex DevContainer on WSL on Windows
 
 ## 操作方法
 
