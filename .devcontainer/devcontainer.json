@@ -1,5 +1,5 @@
 {
-  "name": "LaTeX (TeX Live 2026)",
+  "name": "LaTeX (TeX Live)",
   "dockerComposeFile": "../compose.yaml",
   "service": "tex",
   "workspaceFolder": "/workspace",
