@@ -1,0 +1,10 @@
+services:
+  tex:
+    build:
+      context: .devcontainer
+      args:
+        TEX_UID: ${TEX_UID:-1000}
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    entrypoint: ["python3", "/workspace/tools/tex.py"]

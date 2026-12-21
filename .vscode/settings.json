@@ -1,0 +1,22 @@
+{
+  "[latex]": {
+    "editor.defaultFormatter": "James-Yu.latex-workshop",
+    "editor.tabSize": 2
+  },
+  "latex-workshop.formatting.latex": "latexindent",
+  "latex-workshop.latex.outDir": "%DIR%/build",
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.build.forceRecipeUsage": true,
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.recipes": [
+    { "name": "Build in build/", "tools": ["workspace-latexmk"] }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "workspace-latexmk",
+      "command": "python3",
+      "args": ["%WORKSPACE_FOLDER%/tools/tex.py", "%DOC_EXT%"]
+    }
+  ],
+  "latex-workshop.view.pdf.viewer": "tab"
+}

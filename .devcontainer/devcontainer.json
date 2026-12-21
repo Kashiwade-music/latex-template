@@ -1,0 +1,13 @@
+{
+  "name": "LaTeX (TeX Live 2026)",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "tex",
+  "workspaceFolder": "/workspace",
+  "overrideCommand": true,
+  "remoteUser": "texlive",
+  "customizations": {
+    "vscode": {
+      "extensions": ["james-yu.latex-workshop"]
+    }
+  }
+}
