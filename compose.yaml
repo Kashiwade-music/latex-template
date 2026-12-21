@@ -7,4 +7,4 @@ services:
     working_dir: /workspace
     volumes:
       - .:/workspace
-    entrypoint: ["python3", "/workspace/tools/tex.py"]
+    entrypoint: ["latexmk", "-norc", "-r", "/workspace/.latexmkrc", "-cd"]

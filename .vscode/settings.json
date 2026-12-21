@@ -6,16 +6,16 @@
   "latex-workshop.formatting.latex": "latexindent",
   "latex-workshop.latex.outDir": "%DIR%/build",
   "latex-workshop.latex.autoBuild.run": "onSave",
-  "latex-workshop.latex.build.forceRecipeUsage": true,
+  "latex-workshop.latex.build.enableMagicComments": false,
   "latex-workshop.latex.recipe.default": "first",
   "latex-workshop.latex.recipes": [
-    { "name": "Build in build/", "tools": ["workspace-latexmk"] }
+    { "name": "LuaLaTeX (latexmk)", "tools": ["latexmk"] }
   ],
   "latex-workshop.latex.tools": [
     {
-      "name": "workspace-latexmk",
-      "command": "python3",
-      "args": ["%WORKSPACE_FOLDER%/tools/tex.py", "%DOC_EXT%"]
+      "name": "latexmk",
+      "command": "latexmk",
+      "args": ["-norc", "-r", "%WORKSPACE_FOLDER%/.latexmkrc", "-cd", "%DOC_EXT%"]
     }
   ],
   "latex-workshop.view.pdf.viewer": "tab"
