@@ -4,7 +4,6 @@ services:
       context: .devcontainer
       args:
         TEX_UID: ${TEX_UID:-1000}
-    working_dir: /workspace
     volumes:
       - .:/workspace
     entrypoint: ["latexmk", "-norc", "-r", "/workspace/.latexmkrc", "-cd"]

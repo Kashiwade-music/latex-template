@@ -7,7 +7,6 @@
   "latex-workshop.latex.outDir": "%DIR%/build",
   "latex-workshop.latex.autoBuild.run": "onSave",
   "latex-workshop.latex.build.enableMagicComments": false,
-  "latex-workshop.latex.recipe.default": "first",
   "latex-workshop.latex.recipes": [
     { "name": "LuaLaTeX (latexmk)", "tools": ["latexmk"] }
   ],
@@ -17,6 +16,5 @@
       "command": "latexmk",
       "args": ["-norc", "-r", "%WORKSPACE_FOLDER%/.latexmkrc", "-cd", "%DOC_EXT%"]
     }
-  ],
-  "latex-workshop.view.pdf.viewer": "tab"
+  ]
 }
